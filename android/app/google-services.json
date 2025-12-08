@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1065175740956",
+    "project_id": "chatappkojiharu",
+    "storage_bucket": "chatappkojiharu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065175740956:android:6c099e1b6e1c4b020625d9",
+        "android_client_info": {
+          "package_name": "com.chatappkojiharu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCev7GMs8awptb2bjcPcTPO_DM5AGpQR7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
